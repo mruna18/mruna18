@@ -4,7 +4,7 @@
 
 Building backend systems, APIs, and applications with Python.
 
-I enjoy turning ideas into reliable backend solutions — from designing REST APIs and working with databases to building integrations and handling real-world application workflows.
+I enjoy turning ideas into reliable backend solutions, from designing REST APIs and working with databases to building integrations and handling real-world application workflows.
 
 [LinkedIn](https://www.linkedin.com/in/mrunali-parsekar/) · [Hashnode](https://mrunaliparsekar.hashnode.dev/) · [GitHub](https://github.com/mruna18)
 
