@@ -74,4 +74,4 @@ I enjoy turning ideas into reliable backend solutions, from designing REST APIs 
 
 Always happy to connect, exchange ideas, and talk about technology.
 
-[LinkedIn](https://www.linkedin.com/in/mrunali-parsekar/) · [Hashnode](https://mrunaliparsekar.hashnode.dev/)
+
